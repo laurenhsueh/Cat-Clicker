@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		50C8A9B62E8AFAEC00CBE772 /* congrats.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 50C8A9B32E8AFAEC00CBE772 /* congrats.mp3 */; };
+		50C8A9B82E8AFAEC00CBE772 /* explode.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 50C8A9B52E8AFAEC00CBE772 /* explode.mp3 */; };
+		50C8A9CD2E8AFD6400CBE772 /* backgroundmusic.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 50C8A9CC2E8AFD6400CBE772 /* backgroundmusic.mp3 */; };
+		50C8A9CF2E8AFE2800CBE772 /* eat.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 50C8A9CE2E8AFE2800CBE772 /* eat.mp3 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5024A23B2E6E2E4900EE60B6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +34,10 @@
 		5024A22D2E6E2E4800EE60B6 /* Cat Clicker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Cat Clicker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5024A23A2E6E2E4900EE60B6 /* Cat ClickerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cat ClickerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5024A2442E6E2E4900EE60B6 /* Cat ClickerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cat ClickerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C8A9B32E8AFAEC00CBE772 /* congrats.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = congrats.mp3; sourceTree = "<group>"; };
+		50C8A9B52E8AFAEC00CBE772 /* explode.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = explode.mp3; sourceTree = "<group>"; };
+		50C8A9CC2E8AFD6400CBE772 /* backgroundmusic.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = backgroundmusic.mp3; sourceTree = "<group>"; };
+		50C8A9CE2E8AFE2800CBE772 /* eat.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = eat.mp3; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +90,10 @@
 				5024A23D2E6E2E4900EE60B6 /* Cat ClickerTests */,
 				5024A2472E6E2E4900EE60B6 /* Cat ClickerUITests */,
 				5024A22E2E6E2E4800EE60B6 /* Products */,
+				50C8A9B32E8AFAEC00CBE772 /* congrats.mp3 */,
+				50C8A9B52E8AFAEC00CBE772 /* explode.mp3 */,
+				50C8A9CC2E8AFD6400CBE772 /* backgroundmusic.mp3 */,
+				50C8A9CE2E8AFE2800CBE772 /* eat.mp3 */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +227,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				50C8A9B62E8AFAEC00CBE772 /* congrats.mp3 in Resources */,
+				50C8A9B82E8AFAEC00CBE772 /* explode.mp3 in Resources */,
+				50C8A9CF2E8AFE2800CBE772 /* eat.mp3 in Resources */,
+				50C8A9CD2E8AFD6400CBE772 /* backgroundmusic.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
